@@ -1,0 +1,94 @@
+:root {
+  --utama: #0f766e;
+  --utama-tua: #115e59;
+  --utama-muda: #ccfbf1;
+  --latar: #f5f7f6;
+  --putih: #ffffff;
+  --teks: #1f2933;
+  --teks-redup: #52606d;
+  --garis: #e4e7eb;
+  --bahaya: #b42318;
+
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--teks);
+  background: var(--latar);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--utama);
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Tombol bersama, dipakai oleh RouterLink maupun <button> */
+.tombol {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--utama);
+  border-radius: 8px;
+  background: var(--utama);
+  color: var(--putih);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  background: var(--utama-tua);
+}
+
+.tombol-garis {
+  background: transparent;
+  color: var(--utama);
+}
+
+.tombol-garis:hover {
+  background: var(--utama-muda);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--utama-muda);
+  color: var(--utama-tua);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.panel {
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 1.75rem;
+}
